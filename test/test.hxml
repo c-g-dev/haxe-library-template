@@ -1,0 +1,7 @@
+-cp src
+
+-hl test.hl
+
+--macro include('cases')
+
+-main testcore.RunAllTests
